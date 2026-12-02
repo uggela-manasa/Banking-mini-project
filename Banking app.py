@@ -30,7 +30,7 @@ if deposit_withdraw=="deposite":
      print(f"deposited the ammount in to account:{deposit+balance}:")
 if deposit_withdraw=="withdraw":
      withdraw=int(input("enter the withdraw amount:"))
-     print(f"deposited the ammount in to account:{balance-withdraw}:")
+     print(f"withdraw the ammount in to account:{balance-withdraw}:")
 transaction=input("do you want to check transaction (yes/No):")
 from datetime import date
 
